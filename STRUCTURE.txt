@@ -1,0 +1,130 @@
+📁 instagram-website-analyzer/
+│
+├── 📁 app/
+│   ├── __init__.py           # Package initialization
+│   └── main.py               # 🔥 Main FastAPI application (PORT 4999)
+│
+├── 📄 requirements.txt        # Python dependencies
+├── 📄 README.md              # Complete documentation
+├── 📄 test_api.py            # Test script
+│
+├── 🐳 Dockerfile             # Docker image config
+├── 🐳 docker-compose.yml     # Docker compose config (PORT 4999)
+│
+├── ⚙️ .env.example           # Environment variables template
+├── ⚙️ .gitignore             # Git ignore rules
+│
+├── 🚀 run.sh                 # Linux/Mac startup script
+└── 🚀 run.bat                # Windows startup script
+
+
+============================================
+🎯 QUICK START (PORT 4999)
+============================================
+
+Option 1: Using run scripts (Easiest)
+--------------------------------------
+Linux/Mac:
+  ./run.sh
+
+Windows:
+  run.bat
+
+
+Option 2: Manual
+--------------------------------------
+cd instagram-website-analyzer
+pip install -r requirements.txt
+cd app
+python main.py
+
+
+Option 3: With uvicorn
+--------------------------------------
+uvicorn app.main:app --reload --host 0.0.0.0 --port 4999
+
+
+Option 4: Docker
+--------------------------------------
+docker-compose up --build
+
+
+============================================
+📍 API ENDPOINTS (PORT 4999)
+============================================
+
+Base URL: http://localhost:4999
+
+✅ Root:           GET  /
+✅ Docs:           GET  /docs
+✅ Instagram:      POST /api/instagram
+✅ Website:        POST /api/website
+
+
+============================================
+🧪 TESTING
+============================================
+
+Make sure API is running, then:
+  python test_api.py
+
+
+============================================
+📦 WHAT EACH FILE DOES
+============================================
+
+app/main.py
+  - Main FastAPI application
+  - Instagram analysis endpoint
+  - Website analysis endpoint
+  - Runs on PORT 4999
+
+requirements.txt
+  - fastapi: Web framework
+  - uvicorn: ASGI server
+  - instagrapi: Instagram scraper (lightweight!)
+  - beautifulsoup4: HTML parser
+  - aiohttp: Async HTTP client
+  
+test_api.py
+  - Tests both endpoints
+  - Example usage
+  
+Dockerfile & docker-compose.yml
+  - Containerized deployment
+  - Port 4999 exposed
+  
+run.sh / run.bat
+  - One-command startup
+  - Auto creates venv
+  - Auto installs dependencies
+
+
+============================================
+✨ KEY FEATURES
+============================================
+
+Instagram Analysis:
+  ✓ Followers & Following
+  ✓ Engagement rate calculation
+  ✓ Last post date
+  ✓ Verification status
+  ✓ No login needed (public accounts)
+
+Website Analysis:
+  ✓ Qatar phone numbers (+974)
+  ✓ Email extraction
+  ✓ Page load speed
+  ✓ Content quality score (0-100)
+  ✓ SEO metrics
+
+
+============================================
+⚠️ IMPORTANT NOTES
+============================================
+
+✅ Port 4999 is configured everywhere
+✅ Works with public Instagram accounts
+✅ No API keys needed
+✅ Lightweight dependencies
+✅ No bullshit, just working code

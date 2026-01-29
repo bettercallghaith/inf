@@ -1,0 +1,101 @@
+🚀 QUICK START GUIDE - Port 4999
+=====================================
+
+1️⃣ EASIEST WAY (One Command)
+-----------------------------
+Linux/Mac:
+  cd instagram-website-analyzer
+  ./run.sh
+
+Windows:
+  cd instagram-website-analyzer
+  run.bat
+
+✅ This will:
+  - Create virtual environment
+  - Install all dependencies
+  - Start server on port 4999
+
+
+2️⃣ MANUAL WAY
+-----------------------------
+cd instagram-website-analyzer
+pip install -r requirements.txt
+cd app
+python main.py
+
+
+3️⃣ DOCKER WAY
+-----------------------------
+cd instagram-website-analyzer
+docker-compose up --build
+
+
+🌐 ACCESS THE API
+-----------------------------
+Main API:     http://localhost:4999
+Swagger Docs: http://localhost:4999/docs
+ReDoc:        http://localhost:4999/redoc
+
+
+📝 TEST IT
+-----------------------------
+# Start API first, then in another terminal:
+cd instagram-website-analyzer
+python test_api.py
+
+
+💡 EXAMPLE REQUESTS
+-----------------------------
+
+Instagram:
+curl -X POST "http://localhost:4999/api/instagram" \
+  -H "Content-Type: application/json" \
+  -d '{"username": "cristiano"}'
+
+Website:
+curl -X POST "http://localhost:4999/api/website" \
+  -H "Content-Type: application/json" \
+  -d '{"url": "https://www.notjustanalytics.com"}'
+
+
+🔥 WHAT YOU GET
+-----------------------------
+
+Instagram Analysis:
+  ✓ Followers, following, posts
+  ✓ Engagement rate (%)
+  ✓ Last post date
+  ✓ Verified badge
+  ✓ Public/Private status
+
+Website Analysis:
+  ✓ Qatar phone numbers (+974)
+  ✓ Email addresses
+  ✓ Page load speed
+  ✓ Quality score (0-100)
+  ✓ Word count
+
+
+⚠️ TROUBLESHOOTING
+-----------------------------
+
+Port already in use?
+  lsof -i :4999
+  kill -9 <PID>
+
+Permission denied on run.sh?
+  chmod +x run.sh
+
+Instagram fails?
+  - Check username is correct
+  - Account must be public
+  - Wait a bit if rate limited
+
+
+✅ GUARANTEED TO WORK
+-----------------------------
+✓ Port 4999 configured
+✓ Lightweight libraries
+✓ No API keys needed
+✓ No bullshit
